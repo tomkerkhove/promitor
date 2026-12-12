@@ -8,6 +8,7 @@ version:
 
 - {{% tag changed %}} Migrate to .NET 10
 - {{% tag changed %}} Update .NET runtime to 10.0.14
+- {{% tag changed %}} Update Linux runtime images to .NET 10.0.15 with updated Azure Linux CA certificates.
 - {{% tag changed %}} Update NuGet dependencies
 - {{% tag added %}} Linux container images are published for both `amd64` and `arm64`.
 
@@ -15,5 +16,6 @@ version:
 
 - {{% tag changed %}} Migrate to .NET 10
 - {{% tag changed %}} Update .NET runtime to 10.0.14
+- {{% tag changed %}} Update Linux runtime images to .NET 10.0.15 with updated Azure Linux CA certificates.
 - {{% tag changed %}} Update NuGet dependencies
 - {{% tag added %}} Linux container images are published for both `amd64` and `arm64`.
